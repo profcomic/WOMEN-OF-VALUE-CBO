@@ -1,0 +1,76 @@
+<div class="ladder-page-container">
+  
+  <!-- Left Side/Top: The Eligibility Checker Form -->
+  <section class="eligibility-card">
+    <h2>Membership Eligibility Checker</h2>
+    <p class="section-desc">Before starting your journey up the ladder, verify your compliance with the core constitution criteria of Kenya.</p>
+    
+    <form [formGroup]="eligibilityForm" (ngSubmit)="checkStatus()" class="wov-form">
+      <div class="form-checkbox">
+        <input type="checkbox" id="ageCheck" formControlName="isAdultOrYouth">
+        <label for="ageCheck">Are you over 18 years old (Adult in Kenya), or a young lady between 11–18 years old?</label>
+      </div>
+
+      <div class="form-checkbox">
+        <input type="checkbox" id="mindCheck" formControlName="isSoundMind">
+        <label for="mindCheck">Are you a person of sound mind?</label>
+      </div>
+
+      <div class="form-checkbox">
+        <input type="checkbox" id="objectivesCheck" formControlName="subscribesObjectives">
+        <label for="objectivesCheck">Do you subscribe fully to the objectives and Core Values of WOV?</label>
+      </div>
+
+      <div class="form-checkbox">
+        <input type="checkbox" id="guaranteeCheck" formControlName="willingToGuarantee">
+        <label for="guaranteeCheck">Are you willing to abide by terms and guarantee other members in financial obligations?</label>
+      </div>
+
+      <button type="submit" [disabled]="!eligibilityForm.valid" class="verify-btn">Verify Status</button>
+    </form>
+
+    <!-- Interactive Status Message -->
+    <div *ngIf="verificationResult !== null" class="status-alert" [ngClass]="{'success': verificationResult, 'error': !verificationResult}">
+      <p *ngIf="verificationResult">🎉 <strong>You qualify!</strong> You meet the criteria stated in the Women of Value constitution. Please proceed to full registration.</p>
+      <p *ngIf="!verificationResult">⚠️ Please review the requirements. All checkboxes must be met to satisfy membership conditions.</p>
+    </div>
+  </section>
+
+  <!-- Right Side/Bottom: The 7-Step Vertical Growth Ladder Diagram -->
+  <section class="ladder-visualization">
+    <h2>The WOMAN in WOV Growth Ladder</h2>
+    <p class="section-desc">Track your advancement inside the CBO structure phase by phase:</p>
+
+    <div class="ladder-steps">
+      <div class="step-tier rank-7">
+        <div class="step-num">7</div>
+        <div class="step-details"><h3>Beneficiary</h3><p>Enjoy full structural impact rewards, project fruits, and advanced scaling allocations.</p></div>
+      </div>
+      <div class="step-tier rank-6">
+        <div class="step-num">6</div>
+        <div class="step-details"><h3>Stakeholder</h3><p>Forming strategic alignment out in the regional community spheres.</p></div>
+      </div>
+      <div class="step-tier rank-5">
+        <div class="step-num">5</div>
+        <div class="step-details"><h3>Executive Team</h3><p>Driving operational vision choices alongside regional expansion leads.</p></div>
+      </div>
+      <div class="step-tier rank-4">
+        <div class="step-num">4</div>
+        <div class="step-details"><h3>Committee Member</h3><p>Dedicated individuals managing localized branches and sub-teams.</p></div>
+      </div>
+      <div class="step-tier rank-3">
+        <div class="step-num">3</div>
+        <div class="step-details"><h3>Participation in Meetings</h3><p>Actively inserting your voice into decision routines.</p></div>
+      </div>
+      <div class="step-tier rank-2">
+        <div class="step-num">2</div>
+        <div class="step-details"><h3>Compulsory Conferences, Seminars & Workshops</h3><p>Imparting skills, career training, and mentorship structures.</p></div>
+      </div>
+      <div class="step-tier rank-1 active">
+        <div class="step-num">1</div>
+        <div class="step-details"><h3>Register as a Member</h3><p>Your base foundation level to join the CBO.</p></div>
+      </div>
+    </div>
+  </section>
+
+</div>

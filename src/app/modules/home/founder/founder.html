@@ -1,0 +1,47 @@
+<section class="founder-section">
+
+  <div class="container">
+
+    <div class="founder-image">
+
+      <img
+        [src]="founder.image"
+        [alt]="founder.name"
+      />
+
+    </div>
+
+    <div class="founder-content">
+
+      <span class="section-tag">
+        Meet Our Founder
+      </span>
+
+      <h2>
+        {{ founder.name }}
+      </h2>
+
+      <h4>
+        {{ founder.title }}
+      </h4>
+
+      <p>
+        Women of Value was founded with a vision of empowering women spiritually,
+        socially, and economically. Through mentorship, leadership development,
+        and community transformation, we continue to impact lives and build
+        stronger communities.
+      </p>
+
+      <blockquote>
+        "{{ founder.quote }}"
+      </blockquote>
+
+      <button routerLink="/about">
+        Read Full Story
+      </button>
+
+    </div>
+
+  </div>
+
+</section>

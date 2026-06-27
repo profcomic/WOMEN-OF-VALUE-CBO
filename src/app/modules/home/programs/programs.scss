@@ -1,0 +1,28 @@
+.programs {
+  padding: 100px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 1.5rem;
+}
+
+.program-card {
+  padding: 2rem;
+  border-radius: 20px;
+  background: #faf7ff;
+  text-align: center;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.program-card:hover {
+  background: #7c3aed;
+  color: white;
+}

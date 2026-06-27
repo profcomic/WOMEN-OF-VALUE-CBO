@@ -1,0 +1,4 @@
+.main-viewport {
+  min-height: calc(100vh - 70px - 250px); /* Subtracts height of header & footer */
+  display: block;
+}

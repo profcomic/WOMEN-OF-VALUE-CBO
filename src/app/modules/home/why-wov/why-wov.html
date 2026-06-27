@@ -1,0 +1,31 @@
+<section class="why-wov">
+
+  <div class="container">
+
+    <div class="section-header">
+
+      <span>Why Women Of Value?</span>
+
+      <h2>
+        What Makes Us Different
+      </h2>
+
+    </div>
+
+    <div class="reasons-grid">
+
+      <div
+        class="reason-card"
+        *ngFor="let reason of reasons">
+
+        <h3>{{ reason.title }}</h3>
+
+        <p>{{ reason.description }}</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

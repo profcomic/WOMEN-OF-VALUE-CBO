@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --primary-purple: #5A2A75;    /* Core identity color */
+  --accent-fuchsia: #C72A75;    /* Reflects the vibrant multi-generational arms */
+  --bg-light: #F9F7FA;          /* Soft background */
+  --text-dark: #2B2130;         /* Deep readable body text */
+  --text-light: #FFFFFF;
+  --font-heading: 'Georgia', serif;
+  --font-body: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--primary-purple);
+}

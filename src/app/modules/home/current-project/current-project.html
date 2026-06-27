@@ -1,0 +1,45 @@
+<section class="project-section">
+
+  <div class="container">
+
+    <div class="left">
+
+      <span class="tag">
+        SPOTLIGHTED PROJECT
+      </span>
+
+      <h2>
+        {{ project.title }}
+      </h2>
+
+      <p>
+        Empowering women through entrepreneurship training,
+        financial literacy, mentorship, and business development.
+      </p>
+
+    </div>
+
+    <div class="right">
+
+      <h3>
+        {{ project.beneficiaries }} /
+        {{ project.target }}
+        Beneficiaries Reached
+      </h3>
+
+      <div class="progress">
+
+        <div
+          class="progress-bar"
+          [style.width.%]="project.progress">
+        </div>
+
+      </div>
+
+      <p>{{ project.progress }}% Complete</p>
+
+    </div>
+
+  </div>
+
+</section>

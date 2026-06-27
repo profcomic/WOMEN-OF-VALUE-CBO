@@ -1,0 +1,85 @@
+.ladder-page-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section-desc { color: #666; margin-bottom: 2rem; font-size: 0.95rem; }
+
+/* Eligibility Form Styling */
+.eligibility-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+  align-self: start;
+
+  .form-checkbox {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    
+    input { width: 20px; height: 20px; accent-color: var(--primary-purple); margin-top: 2px; }
+    label { font-size: 0.95rem; color: var(--text-dark); line-height: 1.4; }
+  }
+
+  .verify-btn {
+    width: 100%;
+    background-color: var(--primary-purple);
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    &:disabled { opacity: 0.5; cursor: not-allowed; }
+  }
+
+  .status-alert {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 6px;
+    &.success { background-color: #e6f7ed; color: #1e7e34; }
+    &.error { background-color: #fdf3f3; color: #dc3545; }
+  }
+}
+
+/* Vertical Stairs Ladder Look */
+.ladder-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  .step-tier {
+    display: flex;
+    align-items: center;
+    background: #f1ecf6;
+    border-left: 5px solid #dcd1e7;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0 8px 8px 0;
+    transition: all 0.3s ease;
+
+    /* Push rows outward progressively to emulate stairs */
+    &.rank-1 { margin-left: 60px; border-left-color: var(--primary-purple); background: #fdfbff; box-shadow: 0 2px 8px rgba(0,0,0,0.05);}
+    &.rank-2 { margin-left: 50px; }
+    &.rank-3 { margin-left: 40px; }
+    &.rank-4 { margin-left: 30px; }
+    &.rank-5 { margin-left: 20px; }
+    &.rank-6 { margin-left: 10px; }
+    &.rank-7 { margin-left: 0px;  border-left-color: var(--accent-fuchsia); }
+
+    .step-num { font-size: 1.8rem; font-weight: 900; color: rgba(0,0,0,0.15); width: 40px; }
+    .step-details {
+      h3 { font-size: 1.05rem; margin: 0; color: var(--text-dark); }
+      p { font-size: 0.85rem; color: #666; margin: 0.2rem 0 0 0; }
+    }
+  }
+}

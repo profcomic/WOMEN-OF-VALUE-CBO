@@ -1,0 +1,102 @@
+.social-widget {
+  position: fixed;
+
+  left: 25px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+}
+
+.social-trigger {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #7c3aed;
+  color: white;
+
+  font-size: 1.3rem;
+
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px rgba(124,58,237,.25);
+
+  transition: .3s ease;
+}
+
+.social-trigger:hover {
+  transform: scale(1.05);
+}
+
+/* POPUP */
+
+.social-options {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-left: 12px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateX(-10px);
+
+  transition: .3s ease;
+}
+
+.social-widget:hover .social-options {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+}
+
+/* ICONS */
+
+.social {
+  width: 48px;
+  height: 48px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+
+  color: white;
+
+  transition: .3s ease;
+}
+
+.social:hover {
+  transform: scale(1.1);
+}
+
+.facebook {
+  background: #1877f2;
+}
+
+.instagram {
+  background: #e1306c;
+}
+
+.twitter {
+  background: #000;
+}
+
+.youtube {
+  background: #ff0000;
+}

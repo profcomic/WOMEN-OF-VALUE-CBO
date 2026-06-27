@@ -1,0 +1,70 @@
+.about-wov {
+  padding: 100px 20px;
+  background: #faf7ff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tag {
+  color: #7c3aed;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.heading h2 {
+  font-size: 3rem;
+  margin: 20px 0;
+}
+
+.heading p {
+  max-width: 800px;
+  margin: auto;
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.05);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card i {
+  font-size: 3rem;
+  color: #7c3aed;
+}
+
+.card h3 {
+  margin: 1rem 0;
+}
+
+@media(max-width:768px){
+  .cards{
+    grid-template-columns:1fr;
+  }
+
+  .heading h2{
+    font-size:2rem;
+  }
+}

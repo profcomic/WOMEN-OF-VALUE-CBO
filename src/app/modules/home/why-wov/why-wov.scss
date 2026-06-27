@@ -1,0 +1,42 @@
+.why-wov {
+  padding: 100px 20px;
+  background: #faf7ff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-header span {
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2rem;
+}
+
+.reason-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.05);
+}
+
+.reason-card h3 {
+  color: #5b21b6;
+}
+
+@media(max-width:768px){
+  .reasons-grid{
+    grid-template-columns:1fr;
+  }
+}

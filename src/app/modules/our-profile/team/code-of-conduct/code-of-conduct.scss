@@ -1,0 +1,288 @@
+:host{
+    display:block;
+}
+
+$primary:#8B1E3F;
+$primary-dark:#6f1731;
+$secondary:#F9F6F7;
+$text:#2A2A2A;
+$text-light:#666;
+$white:#fff;
+$border:#ececec;
+$shadow:0 18px 45px rgba(0,0,0,.08);
+$shadow-hover:0 25px 60px rgba(0,0,0,.15);
+$radius:22px;
+$transition:.35s ease;
+
+section{
+    padding:100px 0;
+}
+
+.container{
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+img{
+    display:block;
+    max-width:100%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title span{
+    display:inline-block;
+    color:$primary;
+    font-size:.85rem;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.section-title h2{
+    font-size:2.8rem;
+    color:$text;
+    line-height:1.2;
+    margin-bottom:18px;
+    font-weight:700;
+}
+
+.section-title p{
+    max-width:720px;
+    margin:auto;
+    color:$text-light;
+    line-height:1.9;
+    font-size:1.05rem;
+}
+
+.departments{
+    background:#fff;
+    position:relative;
+}
+
+.department-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.department-card{
+    background:$white;
+    border:1px solid $border;
+    border-radius:$radius;
+    padding:40px 30px;
+    text-align:center;
+    box-shadow:$shadow;
+    transition:$transition;
+    position:relative;
+    overflow:hidden;
+}
+
+.department-card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    height:6px;
+    background:$primary;
+    transform:scaleX(0);
+    transform-origin:left;
+    transition:.4s;
+}
+
+.department-card:hover::before{
+    transform:scaleX(1);
+}
+
+.department-card:hover{
+    transform:translateY(-10px);
+    box-shadow:$shadow-hover;
+}
+
+.department-card .icon{
+    width:85px;
+    height:85px;
+    margin:0 auto 25px;
+    border-radius:50%;
+    background:rgba(139,30,63,.08);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:2.2rem;
+    transition:$transition;
+}
+
+.department-card:hover .icon{
+    background:$primary;
+    color:white;
+    transform:rotate(8deg) scale(1.08);
+}
+
+.department-card h3{
+    color:$text;
+    font-size:1.4rem;
+    margin-bottom:18px;
+}
+
+.department-card p{
+    color:$text-light;
+    line-height:1.9;
+}
+
+/* ======================================================
+   LEADERSHIP PRINCIPLES
+====================================================== */
+
+.leadership-principles{
+    background:$secondary;
+}
+
+.principles-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.principle-card{
+    background:white;
+    padding:40px 35px;
+    border-radius:$radius;
+    border:1px solid $border;
+    text-align:center;
+    transition:$transition;
+    box-shadow:$shadow;
+}
+
+.principle-card:hover{
+    transform:translateY(-10px);
+    box-shadow:$shadow-hover;
+}
+
+.principle-card h3{
+    color:$primary;
+    margin-bottom:18px;
+    font-size:1.5rem;
+    position:relative;
+}
+
+.principle-card h3::after{
+    content:"";
+    width:55px;
+    height:3px;
+    background:$primary;
+    display:block;
+    margin:14px auto 0;
+    border-radius:50px;
+}
+
+.principle-card p{
+    color:$text-light;
+    line-height:1.9;
+}
+
+
+/* ======================================================
+   COMMITMENT
+====================================================== */
+
+.leadership-commitment{
+    background:#fff;
+}
+
+.commitment-card{
+
+    background:linear-gradient(
+        135deg,
+        $primary,
+        $primary-dark
+    );
+
+    color:white;
+    border-radius:28px;
+    padding:90px 70px;
+    text-align:center;
+    box-shadow:0 25px 60px rgba(139,30,63,.30);
+    position:relative;
+    overflow:hidden;
+}
+
+.commitment-card::before{
+    content:"";
+    position:absolute;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:rgba(255,255,255,.06);
+    right:-90px;
+    top:-90px;
+}
+
+.commitment-card::after{
+    content:"";
+    position:absolute;
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    background:rgba(255,255,255,.04);
+    left:-70px;
+    bottom:-70px;
+}
+
+.commitment-card span{
+    display:inline-block;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    font-size:.85rem;
+    font-weight:700;
+    margin-bottom:20px;
+    opacity:.9;
+}
+
+.commitment-card h2{
+    font-size:3rem;
+    margin-bottom:30px;
+    position:relative;
+    z-index:2;
+}
+
+.commitment-card blockquote{
+    max-width:850px;
+    margin:auto;
+    font-size:1.25rem;
+    line-height:2;
+    font-style:italic;
+    position:relative;
+    z-index:2;
+}
+
+/* ======================================================
+   FADE ANIMATION
+====================================================== */
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.departments,
+.leadership-principles,
+.leadership-commitment{
+
+    animation:fadeUp .8s ease both;
+}
